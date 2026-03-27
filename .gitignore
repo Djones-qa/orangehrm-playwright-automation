@@ -2,4 +2,5 @@
 playwright-report/
 test-results/
 screenshots/
+.npm-cache/
 .DS_Store
