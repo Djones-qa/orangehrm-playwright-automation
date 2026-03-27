@@ -12,7 +12,8 @@ export default defineConfig({
   reporter: [['html', { open: 'never' }], ['list']],
   use: {
     baseURL: 'https://opensource-demo.orangehrmlive.com',
-    headless: false,
+    // Run headed locally, headless in CI (no X server available).
+    headless: !!process.env.CI,
     screenshot: 'on',
     video: 'retain-on-failure',
     trace: 'on-first-retry',
