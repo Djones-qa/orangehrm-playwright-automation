@@ -1,0 +1,14 @@
+﻿{
+  "name": "orangehrm-playwright-automation",
+  "version": "1.0.0",
+  "description": "Full site walkthrough automation for OrangeHRM using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "typescript": "^5.0.0"
+  }
+}
